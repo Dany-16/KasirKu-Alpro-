@@ -1,0 +1,10 @@
+BRG001|Mie Instan Goreng|Makanan|3500|48
+BRG002|Air Mineral 600ml|Minuman|4000|36
+BRG003|Beras Premium 5kg|Sembako|72000|12
+BRG004|Minyak Goreng 1L|Sembako|17500|20
+BRG005|Kopi Sachet Susu|Minuman|2500|60
+BRG006|Sabun Mandi Cair|Kebersihan|24000|15
+BRG007|Pasta Gigi Mint|Kebersihan|14500|18
+BRG008|Roti Tawar Kupas|Makanan|16000|10
+BRG009|Susu UHT Cokelat|Minuman|6500|25
+BRG010|Teh Celup Kotak|Minuman|8500|22
